@@ -1,0 +1,1 @@
+export default function Page() { return <main style={{background:'#0f1117',color:'#fff',minHeight:'100vh',padding:32,fontFamily:'sans-serif'}}><h1>arc-yield-guard-agent</h1><p>vault guardrail agent for Arc treasury ops</p><p>Arc Chain: 5042002 • USDC gas • Agent-ready</p></main> }
